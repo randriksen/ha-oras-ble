@@ -1,0 +1,24 @@
+{
+  "domain": "oras_ble",
+  "name": "Oras Bluetooth",
+  "bluetooth": [
+    {
+      "local_name": "ORAS",
+      "manufacturer_id": 305,
+      "connectable": false
+    }
+  ],
+  "codeowners": [
+    "@randriksen"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth_adapters"
+  ],
+  "documentation": "https://github.com/randriksen/ha-oras-ble",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/randriksen/ha-oras-ble/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

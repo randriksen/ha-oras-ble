@@ -1,0 +1,29 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "bluetooth_confirm": {
+        "description": "Do you want to set up {name}?"
+      },
+      "user": {
+        "description": "Choose the tap to add.",
+        "data": {
+          "address": "Tap"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This tap is already set up.",
+      "already_in_progress": "This tap is already being set up.",
+      "no_devices_found": "No Oras taps heard. Run the tap for a few seconds and try again.",
+      "not_supported": "This Bluetooth device is not a supported Oras tap."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "serial_number": {
+        "name": "Serial number"
+      }
+    }
+  }
+}
